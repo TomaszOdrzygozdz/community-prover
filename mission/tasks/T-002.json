@@ -1,0 +1,19 @@
+{
+  "current": "v1",
+  "id": "T-002",
+  "revisions": [
+    {
+      "deliverable": "An explicit finite simple graph with at least one edge and at most two odd-degree vertices, together with an argument that no single trail uses all of its edges.",
+      "issue": 3,
+      "kind": "counterexample",
+      "proposal": "https://github.com/TomaszOdrzygozdz/community-prover/issues/1",
+      "related": [
+        "T-001"
+      ],
+      "revision": "v1",
+      "status": "active",
+      "target": "EULER-NC@v1"
+    }
+  ],
+  "title": "Look for a counterexample to the variant"
+}

@@ -1,0 +1,19 @@
+{
+  "current": "v1",
+  "id": "T-001",
+  "revisions": [
+    {
+      "deliverable": "An informal proof that every finite simple graph with at least one edge and at most two odd-degree vertices has an Euler trail, or a written failed approach that pinpoints the step where connectedness is needed.",
+      "issue": 2,
+      "kind": "proof",
+      "proposal": "https://github.com/TomaszOdrzygozdz/community-prover/issues/1",
+      "related": [
+        "T-002"
+      ],
+      "revision": "v1",
+      "status": "active",
+      "target": "EULER-NC@v1"
+    }
+  ],
+  "title": "Try to prove the variant without connectedness"
+}
