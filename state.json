@@ -1,0 +1,50 @@
+{
+  "awaiting_review": [],
+  "catalog_commit": "a09a1b67c6695c83af87e7a966e68aa45019527d",
+  "config": {
+    "claim_freshness_minutes": 1440,
+    "lease_minutes": 120,
+    "max_active_claims_per_account": 1
+  },
+  "default_branch": "main",
+  "flags": [],
+  "mission": {
+    "id": "euler-demo",
+    "kind": "demonstration",
+    "title": "Euler trails (demonstration)"
+  },
+  "reconciled_at": "2026-12-09T19:08:45Z",
+  "repo": "TomaszOdrzygozdz/community-prover",
+  "reviews": [],
+  "schema": 1,
+  "state": {
+    "activations": {},
+    "events": [],
+    "leases": {},
+    "reconciled_at": "2026-12-09T19:08:45Z",
+    "requests": {},
+    "rotation": 0,
+    "schema": 1,
+    "submissions": {},
+    "threads": {}
+  },
+  "targets": [
+    {
+      "assumptions": [
+        "G is finite, simple and undirected",
+        "G is connected",
+        "G has at least one edge",
+        "at most two vertices of G have odd degree"
+      ],
+      "current": true,
+      "evidence": [],
+      "math_status": "known-result",
+      "parent": null,
+      "ref": "EULER@v1",
+      "role": "primary",
+      "statement": "Every finite connected undirected simple graph with at least one edge and at most two vertices of odd degree has an Euler trail.",
+      "title": "Euler trails in connected graphs"
+    }
+  ],
+  "tasks": []
+}
