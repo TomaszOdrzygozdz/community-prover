@@ -1,5 +1,18 @@
 {
-  "awaiting_review": [],
+  "awaiting_review": [
+    {
+      "author_id": 52889278,
+      "author_login": "TomaszOdrzygozdz",
+      "comment_id": 7562747638,
+      "created_at": "2026-12-09T19:12:01Z",
+      "issue": 3,
+      "kind": "counterexample",
+      "revision": "v1",
+      "submission_id": "S-63e463c79c6d",
+      "task": "T-002",
+      "url": "https://github.com/TomaszOdrzygozdz/community-prover/issues/3#issuecomment-7562747638"
+    }
+  ],
   "catalog_commit": "c5ec8f4a4080f50bc251916324bd0a191b7e302d",
   "config": {
     "claim_freshness_minutes": 1440,
@@ -13,7 +26,7 @@
     "kind": "demonstration",
     "title": "Euler trails (demonstration)"
   },
-  "reconciled_at": "2026-12-09T19:11:33Z",
+  "reconciled_at": "2026-12-09T19:12:22Z",
   "repo": "TomaszOdrzygozdz/community-prover",
   "reviews": [],
   "schema": 1,
@@ -31,21 +44,19 @@
         "revision": "v1",
         "task": "T-002",
         "type": "granted"
+      },
+      {
+        "account_login": "TomaszOdrzygozdz",
+        "at": "2026-12-09T19:12:22Z",
+        "detail": "release 7562752392",
+        "receipt": 7562723626,
+        "revision": "v1",
+        "task": "T-002",
+        "type": "released"
       }
     ],
-    "leases": {
-      "T-002@v1": {
-        "expires_at": "2026-12-09T21:11:33Z",
-        "granted_at": "2026-12-09T19:11:33Z",
-        "holder_id": 52889278,
-        "holder_login": "TomaszOdrzygozdz",
-        "receipt": 7562723626,
-        "requested_at": "2026-12-09T19:11:07Z",
-        "revision": "v1",
-        "task": "T-002"
-      }
-    },
-    "reconciled_at": "2026-12-09T19:11:33Z",
+    "leases": {},
+    "reconciled_at": "2026-12-09T19:12:22Z",
     "requests": {
       "7562723626": {
         "author_id": 52889278,
@@ -59,17 +70,41 @@
         "receipt": null,
         "revision": "v1",
         "task": "T-002"
+      },
+      "7562752392": {
+        "author_id": 52889278,
+        "author_login": "TomaszOdrzygozdz",
+        "created_at": "2026-12-09T19:12:12Z",
+        "decided_at": "2026-12-09T19:12:22Z",
+        "decision": "released",
+        "issue": 3,
+        "op": "release",
+        "reason": "T-002@v1 is available again",
+        "receipt": 7562723626,
+        "revision": "v1",
+        "task": "T-002"
       }
     },
-    "rotation": 0,
+    "rotation": 1,
     "schema": 1,
-    "submissions": {},
+    "submissions": {
+      "7562747638": {
+        "author_id": 52889278,
+        "author_login": "TomaszOdrzygozdz",
+        "created_at": "2026-12-09T19:12:01Z",
+        "issue": 3,
+        "kind": "counterexample",
+        "revision": "v1",
+        "submission_id": "S-63e463c79c6d",
+        "task": "T-002"
+      }
+    },
     "threads": {
       "3": {
-        "cursor": "Y3Vyc29yOnYyOpHPAAAAAcLGASo=",
+        "cursor": "Y3Vyc29yOnYyOpHPAAAAAcLGcYg=",
         "watermark": [
-          "2026-12-09T19:11:07Z",
-          7562723626
+          "2026-12-09T19:12:12Z",
+          7562752392
         ]
       }
     }
@@ -134,16 +169,7 @@
       "issue": 3,
       "issue_url": "https://github.com/TomaszOdrzygozdz/community-prover/issues/3",
       "kind": "counterexample",
-      "lease": {
-        "expires_at": "2026-12-09T21:11:33Z",
-        "granted_at": "2026-12-09T19:11:33Z",
-        "holder_id": 52889278,
-        "holder_login": "TomaszOdrzygozdz",
-        "receipt": 7562723626,
-        "requested_at": "2026-12-09T19:11:07Z",
-        "revision": "v1",
-        "task": "T-002"
-      },
+      "lease": null,
       "older_revisions": [],
       "proposal": "https://github.com/TomaszOdrzygozdz/community-prover/issues/1",
       "related": [
@@ -153,7 +179,7 @@
       "target": "EULER-NC@v1",
       "target_title": "Euler trails without the connectedness assumption",
       "title": "Look for a counterexample to the variant",
-      "work_status": "claimed"
+      "work_status": "available"
     }
   ]
 }
