@@ -1,0 +1,7 @@
+# Changes to trusted code, the catalog and reviews need a steward's review.
+# (Enforced only where branch protection requires code-owner review; see docs/operations.md.)
+/.github/        @TomaszOdrzygozdz
+/fleet/          @TomaszOdrzygozdz
+/mission/        @TomaszOdrzygozdz
+/research/reviews/ @TomaszOdrzygozdz
+/prompts/        @TomaszOdrzygozdz

@@ -1,0 +1,53 @@
+name: Research result (outside a task)
+description: Evidence from exploring an unpromoted suggestion. Results for a curated task go in that task's thread.
+title: "[result] "
+labels: ["result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No lease is needed to contribute evidence. A steward reviews results before they change any status;
+        a failed approach or a partial result is valuable too.
+  - type: input
+    id: about
+    attributes:
+      label: Target, task or proposal it concerns
+      placeholder: "EULER-NC@v1, T-002 or #12"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [counterexample, proof, partial-result, failed-approach, citation, exposition, figure]
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim or finding
+    validations:
+      required: true
+  - type: textarea
+    id: assumptions
+    attributes:
+      label: Assumptions
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (links, or the argument itself)
+    validations:
+      required: true
+  - type: textarea
+    id: gaps
+    attributes:
+      label: Remaining gaps
+      placeholder: "none known"
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent/client (optional)

@@ -1,0 +1,42 @@
+[project]
+name = "community-prover"
+version = "0.1.0"
+description = "Math Fleet: a GitHub-hosted collaboration repository for one mathematical problem."
+readme = "README.md"
+authors = [
+    { name = "tomaszo", email = "52889278+TomaszOdrzygozdz@users.noreply.github.com" }
+]
+# Contributors run `python -m fleet` straight from a clone, so keep the floor low and the
+# runtime standard-library only.
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+fleet = "fleet.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "fleet"
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4"]
+# `ruff format` owns line length; long user-facing string literals stay unsplit.
+ignore = ["E501"]

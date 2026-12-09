@@ -1,0 +1,27 @@
+name: Report a problem or a duplicate
+description: Abuse, spam, a duplicate proposal, or a mistaken interpretation. Goes to the human steward.
+title: "[report] "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The human steward named in mission/mission.json handles reports. For abuse you can also use GitHub's
+        own "Report content" menu on any comment. Do not repeat abusive content here; link to it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options: [duplicate proposal, spam or abuse, mistaken interpretation of the target, problem with the board or a claim, other]
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the issue or comment
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (for a duplicate, link the original)

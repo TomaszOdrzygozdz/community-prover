@@ -1,0 +1,49 @@
+{
+  "current": "v1",
+  "id": "EULER",
+  "parent": null,
+  "proposal": null,
+  "revisions": [
+    {
+      "assumptions": [
+        "G is finite, simple and undirected",
+        "G is connected",
+        "G has at least one edge",
+        "at most two vertices of G have odd degree"
+      ],
+      "definitions": [
+        {
+          "meaning": "A finite simple undirected graph G = (V, E): no loops, no multiple edges.",
+          "term": "graph"
+        },
+        {
+          "meaning": "deg(v) is the number of edges of G incident with the vertex v.",
+          "term": "degree"
+        },
+        {
+          "meaning": "Any two vertices of G are joined by a path in G.",
+          "term": "connected"
+        },
+        {
+          "meaning": "A sequence v0, e1, v1, ..., ek, vk where each ei is an edge joining v(i-1) and vi, and the edges e1, ..., ek are pairwise distinct (vertices may repeat).",
+          "term": "trail"
+        },
+        {
+          "meaning": "A trail that uses every edge of G exactly once. It may be closed (vk = v0) or open.",
+          "term": "Euler trail"
+        }
+      ],
+      "previous": null,
+      "revision": "v1",
+      "sources": [
+        "L. Euler, Solutio problematis ad geometriam situs pertinentis, Commentarii Academiae Scientiarum Petropolitanae 8 (1741), 128-140 (presented 1735).",
+        "C. Hierholzer, Ueber die Moeglichkeit, einen Linienzug ohne Wiederholung und ohne Unterbrechung zu umfahren, Mathematische Annalen 6 (1873), 30-32. doi:10.1007/BF01442866",
+        "R. Diestel, Graph Theory, Graduate Texts in Mathematics 173, Springer, Section 1.8 (Euler tours)."
+      ],
+      "standing": "known-result",
+      "statement": "Every finite connected undirected simple graph with at least one edge and at most two vertices of odd degree has an Euler trail."
+    }
+  ],
+  "role": "primary",
+  "title": "Euler trails in connected graphs"
+}

@@ -1,0 +1,37 @@
+# The only writer of the fleet-state branch. Trusted: it runs reviewed default-branch
+# code only, reads bounded data from curated task threads, and never executes anything
+# from a contributor branch or from the state branch. See docs/operations.md.
+name: reconcile
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *" # GitHub may delay or drop scheduled runs; each pass catches up.
+  workflow_dispatch: # a maintainer can run an immediate pass during a live pilot
+
+permissions: {} # nothing by default; the job below asks for the minimum
+
+concurrency:
+  group: fleet-reconcile
+  cancel-in-progress: false # never kill a pass midway; a queued pass waits its turn
+
+jobs:
+  reconcile:
+    # Scheduled runs always use the default branch. A manual dispatch must too.
+    # Pause without editing code: set the repository variable FLEET_PAUSED to "true".
+    if: >-
+      vars.FLEET_PAUSED != 'true' &&
+      (github.event_name == 'schedule' ||
+       github.ref == format('refs/heads/{0}', github.event.repository.default_branch))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # commit state.json + BOARD.md to fleet-state (fast-forward only, via the API)
+      issues: read # read /claim and /release comments on task threads
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Reconcile claims
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m fleet reconcile --repo "$GITHUB_REPOSITORY" --catalog . --json

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "euler-demo",
+  "title": "Euler trails (demonstration)",
+  "kind": "demonstration",
+  "summary": "A replay of a known theorem: when does a finite graph have an Euler trail? FIXTURE mission for the offline demo; all identities are fixtures.",
+  "stewards": [{"login": "carol-steward", "id": 1003}],
+  "reviewers": [],
+  "primary_targets": ["EULER"],
+  "config": {}
+}

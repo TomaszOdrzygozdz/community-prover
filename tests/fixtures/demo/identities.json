@@ -1,0 +1,7 @@
+{
+  "_comment": "Deterministic FIXTURE identities for the offline demo and the tests. None of these are real accounts.",
+  "alice": {"login": "alice-fixture", "id": 1001},
+  "bob": {"login": "bob-fixture", "id": 1002},
+  "carol": {"login": "carol-steward", "id": 1003},
+  "dave": {"login": "dave-fixture", "id": 1004}
+}

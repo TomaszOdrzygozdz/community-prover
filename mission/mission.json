@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "euler-demo",
+  "title": "Euler trails (demonstration)",
+  "kind": "demonstration",
+  "summary": "A replay of a known theorem: when does a finite graph have an Euler trail? It exercises the whole Math Fleet workflow (suggest, curate, claim, investigate, review, explain) on mathematics a new maintainer can check by hand. It is not an open problem.",
+  "stewards": [{"login": "TomaszOdrzygozdz", "id": 52889278}],
+  "reviewers": [],
+  "primary_targets": ["EULER"],
+  "config": {}
+}

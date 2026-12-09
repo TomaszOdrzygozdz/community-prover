@@ -1,0 +1,7 @@
+# per-user IDE state
+/workspace.xml
+/shelf/
+/usages.statistics.xml
+/dataSources/
+/dataSources.local.xml
+/httpRequests/

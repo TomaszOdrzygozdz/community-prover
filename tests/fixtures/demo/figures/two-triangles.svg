@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" font-family="Helvetica, Arial, sans-serif">
+  <title>Two vertex-disjoint triangles: all degrees are even, yet no single trail uses all six edges</title>
+  <rect width="520" height="230" fill="#ffffff"/>
+  <g stroke="#1565c0" stroke-width="4" fill="none">
+    <path d="M70 170 L170 170 L120 60 Z"/>
+  </g>
+  <g stroke="#c62828" stroke-width="4" fill="none">
+    <path d="M330 170 L430 170 L380 60 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#222" stroke-width="2">
+    <circle cx="70" cy="170" r="13"/><circle cx="170" cy="170" r="13"/><circle cx="120" cy="60" r="13"/>
+    <circle cx="330" cy="170" r="13"/><circle cx="430" cy="170" r="13"/><circle cx="380" cy="60" r="13"/>
+  </g>
+  <g font-size="15" text-anchor="middle" dominant-baseline="central" fill="#222">
+    <text x="70" y="170">a</text><text x="170" y="170">b</text><text x="120" y="60">c</text>
+    <text x="330" y="170">d</text><text x="430" y="170">e</text><text x="380" y="60">f</text>
+  </g>
+  <g font-size="14" fill="#444" text-anchor="middle">
+    <text x="120" y="210">deg = 2 at a, b, c</text>
+    <text x="380" y="210">deg = 2 at d, e, f</text>
+    <text x="260" y="28" font-size="15" fill="#222">No trail can leave one triangle to reach the other</text>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+name: Suggest an idea
+description: A strategy, question, variant, paper, possible counterexample or correction. Visible to everyone at once.
+title: "[idea] "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anyone can suggest. An idea is welcome before it is a lemma: say what you would try and why.
+        Your post is public immediately. A coordinator (a person, or a contributor's own agent) reads new
+        suggestions in small batches and may recommend some as curated tasks in a reviewed digest.
+        You or anyone else may also explore it right away; no permission is needed.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What should we try, ask or check? Plain words are fine.
+    validations:
+      required: true
+  - type: input
+    id: concerns
+    attributes:
+      label: Which target or thread does it concern?
+      description: A target revision such as EULER@v1 (see mission/targets), a task such as T-002, or an issue number.
+      placeholder: "EULER@v1"
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References (optional)
+      description: DOI, arXiv identifier, URL or a bibliographic reference. Link papers; do not paste them.
+  - type: textarea
+    id: test
+    attributes:
+      label: Suggested test (optional)
+      description: A small case, computation or check that would tell us quickly whether the idea works.
+  - type: input
+    id: agent
+    attributes:
+      label: Written with an AI agent? (optional)
+      description: Name the client if one helped, e.g. "Claude Code" or "Codex". You stay the responsible author.
+  - type: checkboxes
+    id: sharing
+    attributes:
+      label: Sharing
+      options:
+        - label: I may share this publicly. It contains no unpublished manuscript unless its author agreed to share it in this public project and to its use by contributors' AI agents.
+          required: true
