@@ -2,7 +2,7 @@
 
 > **Demonstration.** This mission replays a known theorem so newcomers can check every step. It is not an open problem.
 
-**Last confirmed reconciliation:** 2026-12-09T19:12:22Z (UTC). A `/claim` is *pending* until it appears below; the reconcile job runs about every 15 minutes and GitHub may delay scheduled runs.
+**Last confirmed reconciliation:** 2026-12-09T19:12:52Z (UTC). A `/claim` is *pending* until it appears below; the reconcile job runs about every 15 minutes and GitHub may delay scheduled runs.
 
 [Suggest an idea](https://github.com/TomaszOdrzygozdz/community-prover/issues/new?template=proposal.yml) · [Read progress](https://github.com/TomaszOdrzygozdz/community-prover/blob/main/research/PROGRESS.md) · [Curated digests](https://github.com/TomaszOdrzygozdz/community-prover/tree/main/research/digests) · [Raw proposal inbox](https://github.com/TomaszOdrzygozdz/community-prover/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal) · [Figures](https://github.com/TomaszOdrzygozdz/community-prover/tree/main/research/figures) · [Snapshot (JSON)](state.json)
 
@@ -38,6 +38,7 @@ _No reviews yet._
 
 | Comment | Command | Account | Decision | Reason |
 | --- | --- | --- | --- | --- |
+| [7562764507](https://github.com/TomaszOdrzygozdz/community-prover/issues/3#issuecomment-7562764507) | claim T-002 v1 | `TomaszOdrzygozdz` | ignored | edited comments are never commands; post a new comment |
 | [7562752392](https://github.com/TomaszOdrzygozdz/community-prover/issues/3#issuecomment-7562752392) | release T-002 v1 | `TomaszOdrzygozdz` | released | T-002@‍v1 is available again |
 | [7562723626](https://github.com/TomaszOdrzygozdz/community-prover/issues/3#issuecomment-7562723626) | claim T-002 v1 | `TomaszOdrzygozdz` | granted | lease expires at 2026-12-09T21:11:33Z |
 

@@ -26,7 +26,7 @@
     "kind": "demonstration",
     "title": "Euler trails (demonstration)"
   },
-  "reconciled_at": "2026-12-09T19:12:22Z",
+  "reconciled_at": "2026-12-09T19:12:52Z",
   "repo": "TomaszOdrzygozdz/community-prover",
   "reviews": [],
   "schema": 1,
@@ -56,7 +56,7 @@
       }
     ],
     "leases": {},
-    "reconciled_at": "2026-12-09T19:12:22Z",
+    "reconciled_at": "2026-12-09T19:12:52Z",
     "requests": {
       "7562723626": {
         "author_id": 52889278,
@@ -83,9 +83,22 @@
         "receipt": 7562723626,
         "revision": "v1",
         "task": "T-002"
+      },
+      "7562764507": {
+        "author_id": 52889278,
+        "author_login": "TomaszOdrzygozdz",
+        "created_at": "2026-12-09T19:12:39Z",
+        "decided_at": "2026-12-09T19:12:52Z",
+        "decision": "ignored",
+        "issue": 3,
+        "op": "claim",
+        "reason": "edited comments are never commands; post a new comment",
+        "receipt": null,
+        "revision": "v1",
+        "task": "T-002"
       }
     },
-    "rotation": 1,
+    "rotation": 0,
     "schema": 1,
     "submissions": {
       "7562747638": {
@@ -101,10 +114,10 @@
     },
     "threads": {
       "3": {
-        "cursor": "Y3Vyc29yOnYyOpHPAAAAAcLGcYg=",
+        "cursor": "Y3Vyc29yOnYyOpHPAAAAAcLGoNs=",
         "watermark": [
-          "2026-12-09T19:12:12Z",
-          7562752392
+          "2026-12-09T19:12:39Z",
+          7562764507
         ]
       }
     }
