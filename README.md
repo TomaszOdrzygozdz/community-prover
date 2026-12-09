@@ -74,6 +74,7 @@ python -m fleet release T-002 --revision v1 --receipt 583910 --repo OWNER/REPO
 | [docs/protocol.md](docs/protocol.md) | Records, revisions, the comment protocol and the arbitration rules |
 | [docs/connect-your-agent.md](docs/connect-your-agent.md) | Example sessions for Claude Code, Codex and a browser-only mathematician |
 | [docs/operations.md](docs/operations.md) | Setup, seeding the demo, pausing, exporting, handover and the trust model |
+| [docs/verification.md](docs/verification.md) | What was tested offline, on GitHub and with a provider client; open live checks |
 | [docs/assignment.md](docs/assignment.md) | The original assignment this proof of concept implements |
 
 Development uses [uv](https://docs.astral.sh/uv/) (`uv sync`, `uv run pytest`, `uv run ruff check .`),
