@@ -1,6 +1,6 @@
 {
   "awaiting_review": [],
-  "catalog_commit": "a09a1b67c6695c83af87e7a966e68aa45019527d",
+  "catalog_commit": "c5ec8f4a4080f50bc251916324bd0a191b7e302d",
   "config": {
     "claim_freshness_minutes": 1440,
     "lease_minutes": 120,
@@ -13,17 +13,20 @@
     "kind": "demonstration",
     "title": "Euler trails (demonstration)"
   },
-  "reconciled_at": "2026-12-09T19:08:45Z",
+  "reconciled_at": "2026-12-09T19:10:46Z",
   "repo": "TomaszOdrzygozdz/community-prover",
   "reviews": [],
   "schema": 1,
   "state": {
-    "activations": {},
+    "activations": {
+      "T-001@v1": "2026-12-09T19:10:46Z",
+      "T-002@v1": "2026-12-09T19:10:46Z"
+    },
     "events": [],
     "leases": {},
-    "reconciled_at": "2026-12-09T19:08:45Z",
+    "reconciled_at": "2026-12-09T19:10:46Z",
     "requests": {},
-    "rotation": 0,
+    "rotation": 1,
     "schema": 1,
     "submissions": {},
     "threads": {}
@@ -44,7 +47,61 @@
       "role": "primary",
       "statement": "Every finite connected undirected simple graph with at least one edge and at most two vertices of odd degree has an Euler trail.",
       "title": "Euler trails in connected graphs"
+    },
+    {
+      "assumptions": [
+        "G is finite, simple and undirected",
+        "G has at least one edge",
+        "at most two vertices of G have odd degree"
+      ],
+      "current": true,
+      "evidence": [],
+      "math_status": "question",
+      "parent": "EULER@v1",
+      "ref": "EULER-NC@v1",
+      "role": "variant",
+      "statement": "Every finite undirected simple graph with at least one edge and at most two vertices of odd degree has an Euler trail. (EULER@v1 with 'connected' removed.)",
+      "title": "Euler trails without the connectedness assumption"
     }
   ],
-  "tasks": []
+  "tasks": [
+    {
+      "activated_at": "2026-12-09T19:10:46Z",
+      "deliverable": "An informal proof that every finite simple graph with at least one edge and at most two odd-degree vertices has an Euler trail, or a written failed approach that pinpoints the step where connectedness is needed.",
+      "id": "T-001",
+      "issue": 2,
+      "issue_url": "https://github.com/TomaszOdrzygozdz/community-prover/issues/2",
+      "kind": "proof",
+      "lease": null,
+      "older_revisions": [],
+      "proposal": "https://github.com/TomaszOdrzygozdz/community-prover/issues/1",
+      "related": [
+        "T-002"
+      ],
+      "revision": "v1",
+      "target": "EULER-NC@v1",
+      "target_title": "Euler trails without the connectedness assumption",
+      "title": "Try to prove the variant without connectedness",
+      "work_status": "available"
+    },
+    {
+      "activated_at": "2026-12-09T19:10:46Z",
+      "deliverable": "An explicit finite simple graph with at least one edge and at most two odd-degree vertices, together with an argument that no single trail uses all of its edges.",
+      "id": "T-002",
+      "issue": 3,
+      "issue_url": "https://github.com/TomaszOdrzygozdz/community-prover/issues/3",
+      "kind": "counterexample",
+      "lease": null,
+      "older_revisions": [],
+      "proposal": "https://github.com/TomaszOdrzygozdz/community-prover/issues/1",
+      "related": [
+        "T-001"
+      ],
+      "revision": "v1",
+      "target": "EULER-NC@v1",
+      "target_title": "Euler trails without the connectedness assumption",
+      "title": "Look for a counterexample to the variant",
+      "work_status": "available"
+    }
+  ]
 }
