@@ -13,7 +13,7 @@
       "url": "https://github.com/TomaszOdrzygozdz/community-prover/issues/3#issuecomment-7562747638"
     }
   ],
-  "catalog_commit": "c5ec8f4a4080f50bc251916324bd0a191b7e302d",
+  "catalog_commit": "4f40355d94f7c30f2a35748ba3b305723650949a",
   "config": {
     "claim_freshness_minutes": 1440,
     "lease_minutes": 120,
@@ -26,7 +26,7 @@
     "kind": "demonstration",
     "title": "Euler trails (demonstration)"
   },
-  "reconciled_at": "2026-12-09T19:12:52Z",
+  "reconciled_at": "2026-12-10T08:23:54Z",
   "repo": "TomaszOdrzygozdz/community-prover",
   "reviews": [],
   "schema": 1,
@@ -56,7 +56,7 @@
       }
     ],
     "leases": {},
-    "reconciled_at": "2026-12-09T19:12:52Z",
+    "reconciled_at": "2026-12-10T08:23:54Z",
     "requests": {
       "7562723626": {
         "author_id": 52889278,
@@ -98,7 +98,7 @@
         "task": "T-002"
       }
     },
-    "rotation": 0,
+    "rotation": 1,
     "schema": 1,
     "submissions": {
       "7562747638": {
