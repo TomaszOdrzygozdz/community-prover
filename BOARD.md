@@ -2,7 +2,7 @@
 
 > **Demonstration.** This mission replays a known theorem so newcomers can check every step. It is not an open problem.
 
-**Last confirmed reconciliation:** 2026-12-10T08:23:54Z (UTC). A `/claim` is *pending* until it appears below; the reconcile job runs about every 15 minutes and GitHub may delay scheduled runs.
+**Last confirmed reconciliation:** 2026-12-11T01:58:26Z (UTC). A `/claim` is *pending* until it appears below; the reconcile job runs about every 15 minutes and GitHub may delay scheduled runs.
 
 [Suggest an idea](https://github.com/TomaszOdrzygozdz/community-prover/issues/new?template=proposal.yml) · [Read progress](https://github.com/TomaszOdrzygozdz/community-prover/blob/main/research/PROGRESS.md) · [Curated digests](https://github.com/TomaszOdrzygozdz/community-prover/tree/main/research/digests) · [Raw proposal inbox](https://github.com/TomaszOdrzygozdz/community-prover/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal) · [Figures](https://github.com/TomaszOdrzygozdz/community-prover/tree/main/research/figures) · [Snapshot (JSON)](state.json)
 
