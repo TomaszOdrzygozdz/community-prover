@@ -26,7 +26,7 @@
     "kind": "demonstration",
     "title": "Euler trails (demonstration)"
   },
-  "reconciled_at": "2026-12-11T18:00:44Z",
+  "reconciled_at": "2026-12-12T09:27:24Z",
   "repo": "TomaszOdrzygozdz/community-prover",
   "reviews": [],
   "schema": 1,
@@ -56,7 +56,7 @@
       }
     ],
     "leases": {},
-    "reconciled_at": "2026-12-11T18:00:44Z",
+    "reconciled_at": "2026-12-12T09:27:24Z",
     "requests": {
       "7562723626": {
         "author_id": 52889278,
@@ -98,7 +98,7 @@
         "task": "T-002"
       }
     },
-    "rotation": 1,
+    "rotation": 0,
     "schema": 1,
     "submissions": {
       "7562747638": {
